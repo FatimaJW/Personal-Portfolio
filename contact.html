@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Fatima</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="grid-container">
+
+        <div class="header">
+            <h1>Fatima</h1>
+            <p>Aspiring Web Developer</p>
+        </div>
+
+        <div class="nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <!-- Contact form section -->
+        <div class="main">
+            <h2>Get In Touch</h2>
+
+            <p>I would love to hear from you! Whether you have a project idea,
+            an opportunity or just want to say hello, feel free to get in touch.</p>
+
+            <br>
+
+            <form class="contact-form" id="contactForm">
+
+                <!-- Name field -->
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" />
+
+                <!-- Email field -->
+                <label for="email">Email Address</label>
+                <input type="text" id="email" name="email" placeholder="Enter your email" />
+
+                <!-- Subject dropdown -->
+                <label for="subject">Subject</label>
+                <select id="subject" name="subject">
+                    <option value="work">Work Opportunity</option>
+                    <option value="project">Project Collaboration</option>
+                    <option value="hello">Just Saying Hello</option>
+                    <option value="other">Other</option>
+                </select>
+
+                <!-- Message text area -->
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5"
+                    placeholder="Write your message here..."></textarea>
+
+                <!-- How did you find me -->
+                <label>How did you find my portfolio?</label>
+                <input type="radio" name="find" value="university" /> University
+                <input type="radio" name="find" value="social" /> Social Media
+                <input type="radio" name="find" value="other" /> Other
+                <br><br>
+
+                <!-- Newsletter checkbox -->
+                <input type="checkbox" name="newsletter" />
+                Keep me updated with your latest projects
+                <br>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+        </div>
+
+        <div class="footer">
+            <p>&copy; 2026 Fatima | Web Developer Portfolio</p>
+        </div>
+
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
